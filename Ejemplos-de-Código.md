@@ -1,1 +1,1 @@
-[ab](https://github.com/bizuit/BIZUIT/)
+abc[aaaa](https://github.com/bizuit/BIZUIT/wiki/Obtener-el-valor-de-un-Control)
